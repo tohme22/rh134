@@ -1,4 +1,4 @@
-FROM registry.redhat.io/rhel10/rhel-bootc:latest
+FROM registry.lab.example.com:5000/rhel10/rhel-bootc
 
 COPY classroom.repo /etc/yum.repos.d/
 
