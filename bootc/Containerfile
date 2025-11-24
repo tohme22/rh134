@@ -6,7 +6,7 @@ COPY classroom.repo /etc/yum.repos.d/
     # we have /var as a machine-local mount by default.  Because this content
     # should be read-only (at runtime) and versioned with the container image,
     # we move it to /usr/share/www instead.
-RUN dnf -y install httpd mod_ssl vim-enhanced httpd-filesystem && \
+RUN dnf -y install httpd && \
     dnf clean all && \ 
     systemctl enable httpd && \
     mv /var/www /usr/share/www && \
